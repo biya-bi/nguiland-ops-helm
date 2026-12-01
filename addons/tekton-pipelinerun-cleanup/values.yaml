@@ -9,7 +9,7 @@ command:
 
 serviceAccount:
   create: false
-  name: "tekton-pipeline"
+  name: "tekton-pipelinerun-cleaner"
 
 schedule: "0 * * * *"
 
