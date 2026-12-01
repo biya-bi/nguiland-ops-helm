@@ -1,6 +1,0 @@
-dependencies:
-- name: artifactory-common
-  repository: file://../artifactory-common
-  version: 0.1.1
-digest: sha256:00fdcb22a8d0bab1e0c5ba6f972e03298f3ac51f6d61439dabaf117e54d7d5e1
-generated: "2026-11-13T05:12:09.252106-05:00"

@@ -1,7 +1,7 @@
 replicaCount: 1
 
 image:
-  repository: artifactory-jcr.local/docker-local/org.nguiland.infra/git-event-listener
+  repository: forgejo.nguiland.org/nguiland/org.nguiland.infra/git-event-listener
   pullPolicy: IfNotPresent
   tag: "1.0.0"
 
